@@ -1,3 +1,3 @@
 Welcome to the PicoZen wiki!
 
-[API Documentation](/api)
+[API Documentation](api)
